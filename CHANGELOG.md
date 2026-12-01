@@ -1,5 +1,20 @@
 # Changelog
 
+## Release v5.4.0 (01.12.2026)
+
+- **Viewer changes**
+
+    - **Changes**
+        - `jupyter_cadquery` depends on `cad-viewer-widget>=4.4.0, <4.5` (was `>=4.3.0, <4.4`) and `ocp-viewer-core>=1.3.0, <1.4.0` (was `>=1.2.0, <1.3.0`), so it installs beside OCP CAD Viewer 4.4.0 and ocp_viewer 1.4.0; cad-viewer-widget 4.4 ships ocp-viewer-core JavaScript 1.3.0, whose major.minor the Python side has to match
+
+- **Inherited changes**
+    - **from ocp-viewer-core 1.3.0** (was 1.2.0)
+        - `edge_ids`, `face_ids` and `vertex_ids` in `ocp_viewer_core.selectors`: the viewer's indices of given build123d or CadQuery shapes, the inverse of `select_edges`, `select_faces` and `select_vertices`
+        - The MCP server for agents works with OCP CAD Viewer for VS Code and the standalone ocp_viewer; Jupyter CadQuery is not covered yet
+    - **from cad-viewer-widget 4.4.0** (was 4.3.0)
+        - three-cad-viewer 5.2.2 (was 5.2.1): only `captureView` changes, which the widget does not use; nothing changes in the viewer
+        - The npm package and the labextension carry the license texts of the code they bundle, and the npm package declares the license `BSD-3-Clause`
+
 ## Release v5.3.0 (20.11.2026)
 
 - **Viewer changes**
